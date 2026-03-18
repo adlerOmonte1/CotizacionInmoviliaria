@@ -67,7 +67,7 @@ const ClienteScreen = ({navigation,route}) => {
                     <Text>Email</Text>
                     <TextInput
                         placeholder="Ej: adler@gmail.com"
-                        placeholderTextColor="#9CA3AF"
+                        placeholderTextColor="#9CA3AD"
                         value={email}
                         onChangeText={setEmail}
                     />
